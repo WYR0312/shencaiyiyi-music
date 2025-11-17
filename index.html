@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>神采奕奕的私人空间 · 音乐分享</title>
+    <meta
+      name="description"
+      content="神采奕奕的私人空间——为灵感与音乐而生的私密角落，收藏你的灵魂歌单。"
+    />
+    <link rel="canonical" href="https://shencaiyiyi.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600&family=Outfit:wght@400;600&family=Playfair+Display:wght@500;600&family=Space+Grotesk:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-frame">
+      <header class="site-header">
+        <div class="logo">
+          <div class="sparkle"></div>
+          <div>
+            <p class="eyebrow">私人电台</p>
+            <h1>神采奕奕</h1>
+          </div>
+        </div>
+        <div class="header-qr">
+          <img
+            src="assets/微信图片_20251117211540.png"
+            alt="扫描添加微信神采奕奕"
+            loading="lazy"
+          />
+          <div>
+            <p class="eyebrow">微信连线</p>
+            <p class="qr-caption">扫码加我好友，解锁暗号推送</p>
+          </div>
+        </div>
+        <nav class="site-nav">
+          <a href="#featured">精选歌单</a>
+          <a href="#mixtapes">心情混音</a>
+          <a href="#journal">留言簿</a>
+          <a href="#contact">珍藏我</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-text">
+            <p class="eyebrow">今晚的主题 · Moonlit Bloom</p>
+            <h2>神采奕奕的私人空间</h2>
+            <p>
+              一处只为灵魂开放的聆听角落，收藏会发光的声音、会跳动的故事。戴上耳机，和我一起，在音乐里发光。
+            </p>
+            <ul class="hero-badges">
+              <li>Curated Vinyl</li>
+              <li>Lunar Moodboard</li>
+              <li>Analog Warmth</li>
+            </ul>
+            <div class="hero-actions">
+              <button class="primary" data-playlist="nightPulse">
+                立即收听
+              </button>
+              <button class="ghost" data-scroll="#journal">留下心情</button>
+            </div>
+          </div>
+          <div class="hero-card">
+            <p>NOW SPINNING</p>
+            <h3>Night Pulse</h3>
+            <p class="hero-card-desc">
+              城市 2AM 的霓虹心跳，低语的合成器与温柔鼓点。
+            </p>
+            <div class="now-playing">
+              <div class="wave"></div>
+              <span>02:47</span>
+            </div>
+          </div>
+          <div class="hero-gallery">
+            <figure>
+              <img
+                src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=500&q=80"
+                alt="Vinyl player"
+              />
+              <figcaption>午夜唱臂 · 轻触心跳</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=500&q=80"
+                alt="Warm lights"
+              />
+              <figcaption>柔光 · 将情绪温柔折叠</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="aura-section" id="aura">
+          <div class="section-heading">
+            <p class="eyebrow">lunar aura</p>
+            <h3>月光气质图鉴</h3>
+          </div>
+          <div class="aura-grid">
+            <article>
+              <h4>月影序章</h4>
+              <p>将 Playfair Display 的优雅字姿与合成器的呼吸融合，先感受质感，再放松肩膀。</p>
+            </article>
+            <article>
+              <h4>丝绒声场</h4>
+              <p>以深海蓝为主调，穿插金色线条，捕捉每一次低频回旋的温度。</p>
+            </article>
+            <article>
+              <h4>香气注脚</h4>
+              <p>桂花、黑胡椒与电子节拍共存，是神采奕奕独有的仪式感。</p>
+            </article>
+            <article>
+              <h4>私语收藏</h4>
+              <p>留白、慢节奏与手写质感，像夜晚的信笺，永远柔和且坚定。</p>
+            </article>
+          </div>
+          <div class="aura-marquee">
+            <span>Analog Poetry</span>
+            <span>Moonlit Bloom</span>
+            <span>Vinyl Ritual</span>
+            <span>Slow Listening</span>
+          </div>
+        </section>
+
+        <section id="featured" class="featured-section">
+          <div class="section-heading">
+            <p class="eyebrow">耳蜗私藏</p>
+            <h3>精选灵魂歌单</h3>
+          </div>
+          <div class="playlist-grid" id="featuredPlaylists"></div>
+        </section>
+
+        <section id="mixtapes" class="mixtape-section">
+          <div class="section-heading">
+            <p class="eyebrow">mood sequencing</p>
+            <h3>心情混音实验室</h3>
+          </div>
+          <div class="mixtape-lab">
+            <div class="mixtape-panel">
+              <label for="vibeRange">情绪亮度</label>
+              <input id="vibeRange" type="range" min="0" max="100" value="65" />
+              <label for="energyRange">能量指数</label>
+              <input
+                id="energyRange"
+                type="range"
+                min="0"
+                max="100"
+                value="40"
+              />
+              <button id="generateMix">生成混音灵感</button>
+              <p class="mix-result" id="mixResult">等待调配中…</p>
+            </div>
+            <div class="mixtape-cards" id="mixCards"></div>
+          </div>
+        </section>
+
+        <section class="player-section">
+          <div class="section-heading">
+            <p class="eyebrow">快照播放</p>
+            <h3>此刻正在播放</h3>
+          </div>
+          <div class="player-card">
+            <div class="player-meta">
+              <p class="track-tag" id="playerTag">夜光律动</p>
+              <h4 id="playerTitle">Night Pulse</h4>
+              <p id="playerDesc">点击任意歌单即可接管播放器。</p>
+            </div>
+            <div class="player-controls">
+              <audio id="audioPlayer" controls preload="auto">
+                <source
+                  src="https://cdn.pixabay.com/download/audio/2023/03/24/audio_ce1fbcdd25.mp3?filename=in-the-city-141900.mp3"
+                  type="audio/mpeg"
+                />
+                您的浏览器不支持音频播放。
+              </audio>
+              <div class="player-buttons">
+                <button id="prevBtn" aria-label="上一首">⟲</button>
+                <button id="playBtn" aria-label="播放/暂停">▶</button>
+                <button id="nextBtn" aria-label="下一首">⟳</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="legacy-section">
+          <div class="section-heading">
+            <p class="eyebrow">listening ritual</p>
+            <h3>聆听仪式感</h3>
+          </div>
+          <div class="legacy-grid">
+            <article>
+              <h4>01 · 点亮香薰</h4>
+              <p>月光白茶与琥珀木交织，为旋律准备柔和的入场光。</p>
+            </article>
+            <article>
+              <h4>02 · 对齐心跳</h4>
+              <p>先让呼吸落在 90 BPM，心与低频同步，再进入宇宙。</p>
+            </article>
+            <article>
+              <h4>03 · 写下瞬间</h4>
+              <p>把每次悸动写进留言簿，下一次播放时便能温柔拾起。</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="journal" class="journal-section">
+          <div class="section-heading">
+            <p class="eyebrow">秘密留言簿</p>
+            <h3>今晚的心情</h3>
+          </div>
+          <form id="journalForm" class="journal-form">
+            <label for="journalMood">你的情绪色号</label>
+            <input
+              type="text"
+              id="journalMood"
+              placeholder="例如：月白 · 微醺 · 满格能量"
+              required
+            />
+            <label for="journalText">想说的话</label>
+            <textarea
+              id="journalText"
+              rows="4"
+              placeholder="把此刻的悸动藏在这里…"
+              required
+            ></textarea>
+            <button type="submit">收录在空间</button>
+          </form>
+          <div class="journal-board" id="journalBoard"></div>
+        </section>
+
+        <section id="contact" class="contact-section">
+          <div class="section-heading">
+            <p class="eyebrow">地下频段</p>
+            <h3>加入神采奕奕的暗号</h3>
+          </div>
+          <div class="contact-card">
+            <p>
+              想收到下一期播放列表、限定 Mixtape 或者深夜电台推送？留下你的暗号吧。
+            </p>
+            <p class="contact-link">
+              官网入口：
+              <a href="https://shencaiyiyi.com" target="_blank" rel="noreferrer"
+                >shencaiyiyi.com</a
+              >
+            </p>
+            <form id="contactForm">
+              <input type="email" placeholder="你的邮箱" required />
+              <button type="submit">递交给宇宙</button>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>© 神采奕奕的私人空间 · 保留每一份悸动</p>
+        <p>Made with vinyl static & midnight caffeine.</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
